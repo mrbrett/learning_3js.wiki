@@ -1,1 +1,1 @@
-Welcome to the learning_3js wiki!
+##### Wiki pages in construction. Only added one section so far and the formatting and images didnt upload. More to come tomorrow and next day.
