@@ -194,7 +194,7 @@ The material is like the skin of the object, which defines what the outside of a
 <div><br/></div>
 <div><b><i>note: writing shaders isn’t done in JavaScript. You have to write shaders in a C-like language called GLSL.</i></b></div>
 <div><br/></div>
-<div><i><u>Much more detail on vertex and fragment shaders will be covered later — check out http://glsl.heroku.com for tons of examples (its a place where people post and checkout fragment and vertex shaders to share)</u></i></div>
+<div><i><u>Much more detail on vertex and fragment shaders will be covered later — check out **http://glslsandbox.com/** for tons of examples (its a place where people post and checkout fragment and vertex shaders to share)</u></i></div>
 <div><i><u><br/></u></i></div>
 <div><br/></div>
 <div><br/></div>
