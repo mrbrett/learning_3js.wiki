@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
 <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="exporter-version" content="Evernote Mac 5.5.1 (402628)"/><meta name="altitude" content="1593"/><meta name="author" content="beastmasterbrett"/><meta name="created" content="2015-03-17 23:22:27 +0000"/><meta name="latitude" content="39.77236812847301"/><meta name="longitude" content="-104.9821845396543"/><meta name="updated" content="2015-03-19 04:20:13 +0000"/><title>THREEJS4 Materials</title></head><body style="word-wrap: break-word; -webkit-nbsp-mode: space; -webkit-line-break: after-white-space;">
 The material is like the skin of the object, which defines what the outside of a geometry looks like. For example, a skin defines whether a geometry is metallic-looking, transparent, or shown as a wireframe. 
 <div><br/></div>
